@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Web Development</title>
+    <link rel="stylesheet" href="index.js" />
   </head>
   <body>
     <!-- header-bar -->
@@ -20,43 +21,92 @@
     </header>
 
     <!-- Hero-Section -->
-<main>
-    <section id="Home">
-      <h1>“Hello, I am Mustakim Shaikh</h1>
-      <h2>“Aspiring Full Stack Developer”</h2>
-      <p>“Interested in Web Development and Cyber Security”</p>
-    </section>
+    <main>
+      <section id="Home">
+        <h1>“Hello, I am Mustakim Shaikh</h1>
+        <h2>“Aspiring Full Stack Developer”</h2>
+        <p>“Interested in Web Development and Cyber Security”</p>
+      </section>
 
-    <!-- About-Section -->
+      <!-- About-Section -->
 
-    <section id="about">
-      <h2>About Me</h2>
-      <p>
-        I am webdevelopment student, I am learning about HTML,CSS,Javascript
-      </p>
-    </section>
+      <section id="about">
+        <h2>About Me</h2>
+        <p>
+          I am webdevelopment student, I am learning about HTML,CSS,Javascript
+        </p>
+      </section>
 
-    <!-- Skill-Section -->
+      <!-- Skill-Section -->
 
-    <section id="skill">
-      <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>React</li>
-        <li>Node.js</li>
-      </ul>
-    </section>
+      <section id="skill">
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>Node.js</li>
+        </ul>
+      </section>
 
-    <!-- Contact-Section -->
+      <!-- Contact-Section -->
 
-    <section id="Contact">
-      <h2>Contact Me</h2>
+      <section id="Contact">
+        <h2>Contact Me</h2>
 
-      <p>Email : mustkim@example.com</p>
-      <p>GitHub : <a href="#">GitHub Profile</a></p>
-    </section>
-</main>
+        <p>Email : mustkim@example.com</p>
+        <p>GitHub : <a href="#">GitHub Profile</a></p>
+      </section>
+
+      <!-- Contact - Form -->
+      <section id="contact-form">
+        <form action="" onsubmit="handleContact(event)">
+          <label for="full-name">Full Name:</label>
+          <input
+            type="text"
+            id="full-name"
+            placeholder="Enter FUll Name"
+            required
+          /><br />
+
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter Email"
+            required
+          /><br />
+
+          <label for="phone-number">Phone Number:</label>
+          <input
+            type="number"
+            id="phone-number"
+            placeholder="Enter Phone Number"
+            required
+          /><br />
+
+          <label for="subject">Subject:</label>
+          <input
+            type="text"
+            id="subject"
+            placeholder="Enter Subject"
+            required
+          /><br />
+
+          <label for="message">Message:</label>
+          <textarea
+            name="message"
+            id="message"
+            placeholder="Enter Message"
+            required
+          ></textarea
+          ><br />
+
+          <button type="submit" id="submit-btn">Submit Button</button>
+          <button type="reset" id="reset-btn">Reset Button</button>
+        </form>
+      </section>
+    </main>
     <!-- Footer-Bar -->
 
     <footer>
