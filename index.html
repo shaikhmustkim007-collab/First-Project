@@ -3,70 +3,91 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="index.css" />
     <title>Web Development</title>
   </head>
   <body>
     <!-- header-bar -->
 
     <header>
-      <nav>
-        <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skill">Skill</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+          <a href="" class="navbar-brand">Mustakim</a>
+          <ul class="navbar-nav  ms-auto">
+            <li class="nav-item active">
+              <a class="nav-link active" href="#home">Home</a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="#skill">Skill</a>
+            </li>
+            <li class="nav-item active">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
       </nav>
     </header>
 
     <!-- Hero-Section -->
     <main>
-      <section id="Home">
+      <section id="home" class="hero text-center p-5 ">
+        <div class="row">
+          <div class="col-6 undered-text">
         <h1>“Hello, I am Mustakim Shaikh</h1>
         <h2>“Aspiring Full Stack Developer”</h2>
-        <p>“Interested in Web Development and Cyber Security”</p>
+        <p>“Interested in Web Development and Cyber Security”</p></div>
+          <div class="col-6 d-flex justify-content-center align-items-center"> 
+            <button class="btn btn-primary hero-btn  px-4 py-2">Hired Me</button>
+            </div>
+        </div>
+
       </section>
 
       <!-- About-Section -->
 
       <section id="about">
-        <h2>About Me</h2>
-        <p>
-          I am web development student, I am learning about HTML,CSS,Javascript.
+        <h2 class="about text-center">About Me</h2>
+        <p class="under-text text-center">
+I am a passionate Web Development student currently learning HTML, CSS,
+JavaScript, React, and Node.js. I enjoy building responsive websites and
+exploring Cyber Security concepts.
         </p>
       </section>
 
       <!-- Skill-Section -->
 
-      <section id="skill">
-        <h2>Skill</h2>
-        <ul>
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
-          <li>React</li>
-          <li>Node.js</li>
+      <section id="skill" class=" skills flex-wrap gap-3">
+        <h2 class="text-center">Skills</h2>
+        <ul class="list-unstyled dropdown d-flex justify-content-around">
+          <li class="card me-2 text-center p-3 dropdown-item">HTML</li>
+          <li class="card me-2 text-center p-3 dropdown-item">CSS</li>
+          <li class="card me-2 text-center p-3 dropdown-item">JavaScript</li>
+          <li class="card me-2 text-center p-3 dropdown-item">React</li>
+          <li class="card me-2 text-center p-3 dropdown-item">Node.js</li>
         </ul>
       </section>
 
-      <!-- Contact-Section -->
-
-      <section id="Contact">
-        <h2>Contact Me</h2>
-
-        <p>Email : mustkim@example.com</p>
-        <p>GitHub : <a href="#">GitHub Profile</a></p>
-      </section>
-
       <!-- Contact - Form -->
-      <section id="contact-form">
+      <section id="contact-form" class="container contact-form">
+        <div class="card p-4 shadow">
+<h2 class="text-center">Contact Form</h2>
         <form action="" onsubmit="handleContact(event)">
-          <label for="full-name">Full Name:</label>
+          <label for="full-name" class="">Full Name:</label>
           <input
             type="text"
             id="full-name"
             placeholder="Enter FUll Name"
             required
+            class="form-control"
           /><br />
 
           <label for="email">Email:</label>
@@ -75,6 +96,7 @@
             id="email"
             placeholder="Enter Email"
             required
+            class="form-control"
           /><br />
 
           <label for="phone-number">Phone Number:</label>
@@ -83,6 +105,7 @@
             id="phone-number"
             placeholder="Enter Phone Number"
             required
+            class="form-control"
           /><br />
 
           <label for="subject">Subject:</label>
@@ -91,6 +114,7 @@
             id="subject"
             placeholder="Enter Subject"
             required
+            class="form-control"
           /><br />
 
           <label for="message">Message:</label>
@@ -99,20 +123,43 @@
             id="message"
             placeholder="Enter Message"
             required
+            class="form-control"
           ></textarea
           ><br />
-
-          <button type="submit" id="submit-btn">Submit Button</button>
-          <button type="reset" id="reset-btn">Reset Button</button>
+          <div class="buttons">
+            <button type="submit" class="btn btn-primary" id="submit-btn">
+              Submit Button
+            </button>
+            <button type="reset" class="btn btn-primary" id="reset-btn">
+              Reset Button
+            </button>
+          </div>
+        </div>
+        
         </form>
       </section>
+
+      <!-- Contact-Section -->
+
+      <section id="Contact" class="container mt-4">
+        <div class="row">
+          <div class="col-4">
+        <h2 class="">Contact Me</h2>
+
+        <p class="">mustkim@example.com</p>
+        <p> <a href="#">GitHub Profile</a></p>
+      </section>
+          </div>
+        </div>
     </main>
     <!-- Footer-Bar -->
 
-    <footer>
-      <p>© 2026 Mustakim Shaikh. All Rights Reserved.</p>
+    <footer class="container">
+      <div class="line"></div>
+      <p class="text-center fs-6">
+        © 2026 Mustakim Shaikh. All Rights Reserved.
+      </p>
     </footer>
-
 
     <script src="index.js"></script>
   </body>
